@@ -39,3 +39,4 @@ dist-ssr
 .demo-audio
 supabase/.temp
 supabase/.branches
+.env.local
